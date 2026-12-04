@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03T09:59:54Z",
+    "lastUpdated": "2026-12-04T07:38:41Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000055580",
@@ -30,7 +30,7 @@
       "category": "Business",
       "closingDate": "2027-01-12",
       "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062758",
-      "firstSeen": "2026-12-03"
+      "firstSeen": "2026-12-04"
     },
     {
       "id": "VAC2000062769",
@@ -42,7 +42,7 @@
       "category": "Business",
       "closingDate": "2026-12-15",
       "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062769",
-      "firstSeen": "2026-12-03"
+      "firstSeen": "2026-12-04"
     }
   ],
   "companies": [
@@ -117,7 +117,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-03T09:59:36Z",
+        "checkedAt": "2026-12-04T07:38:26Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -215,7 +215,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-03T09:59:39Z",
+        "checkedAt": "2026-12-04T07:38:28Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -277,7 +277,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-03T09:59:40Z",
+        "checkedAt": "2026-12-04T07:38:29Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -339,7 +339,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-03T09:59:42Z",
+        "checkedAt": "2026-12-04T07:38:30Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 8,
@@ -418,7 +418,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-03T09:59:44Z",
+        "checkedAt": "2026-12-04T07:38:32Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -497,7 +497,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-03T09:59:45Z",
+        "checkedAt": "2026-12-04T07:38:34Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -551,8 +551,8 @@
           "closingDate": "2027-01-24",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064161",
           "govVacancyId": "VAC2000064161",
-          "firstSeen": "2026-12-03",
-          "lastSeen": "2026-12-03",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064161"
@@ -568,8 +568,8 @@
           "closingDate": "2027-01-24",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064228",
           "govVacancyId": "VAC2000064228",
-          "firstSeen": "2026-12-03",
-          "lastSeen": "2026-12-03",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
           "customerFacing": "core",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064228"
@@ -585,15 +585,15 @@
           "closingDate": "2027-01-24",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064232",
           "govVacancyId": "VAC2000064232",
-          "firstSeen": "2026-12-03",
-          "lastSeen": "2026-12-03",
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
           "customerFacing": "core",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064232"
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-03T09:59:46Z",
+        "checkedAt": "2026-12-04T07:38:34Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -655,7 +655,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-03T09:59:47Z",
+        "checkedAt": "2026-12-04T07:38:35Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
