@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09T23:14:15Z",
+    "lastUpdated": "2026-12-11T01:18:14Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000055580",
@@ -19,10 +19,7 @@
       "VAC2000063983",
       "VAC2000063974"
     ],
-    "newSinceLastScrape": [
-      "VAC2000063983",
-      "VAC2000063974"
-    ]
+    "newSinceLastScrape": []
   },
   "interestListings": [
     {
@@ -35,7 +32,7 @@
       "category": "Business",
       "closingDate": "2027-01-12",
       "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062758",
-      "firstSeen": "2026-12-09"
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "VAC2000062769",
@@ -47,7 +44,7 @@
       "category": "Business",
       "closingDate": "2026-12-15",
       "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062769",
-      "firstSeen": "2026-12-09"
+      "firstSeen": "2026-12-11"
     }
   ],
   "companies": [
@@ -122,7 +119,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:14:01Z",
+        "checkedAt": "2026-12-11T01:17:56Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -220,7 +217,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:14:04Z",
+        "checkedAt": "2026-12-11T01:18:00Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -282,7 +279,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:14:05Z",
+        "checkedAt": "2026-12-11T01:18:00Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -336,8 +333,8 @@
           "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983"
@@ -353,8 +350,8 @@
           "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983"
@@ -370,8 +367,8 @@
           "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983"
@@ -387,8 +384,8 @@
           "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983"
@@ -404,8 +401,8 @@
           "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063974",
           "govVacancyId": "VAC2000063974",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063974"
@@ -421,15 +418,15 @@
           "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063974",
           "govVacancyId": "VAC2000063974",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063974"
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:14:06Z",
+        "checkedAt": "2026-12-11T01:18:02Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 8,
@@ -508,7 +505,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:14:08Z",
+        "checkedAt": "2026-12-11T01:18:04Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -587,7 +584,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:14:08Z",
+        "checkedAt": "2026-12-11T01:18:05Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -641,8 +638,8 @@
           "closingDate": "2027-01-24",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064161",
           "govVacancyId": "VAC2000064161",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "internal",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064161"
@@ -658,8 +655,8 @@
           "closingDate": "2027-01-24",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064228",
           "govVacancyId": "VAC2000064228",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "core",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064228"
@@ -675,15 +672,15 @@
           "closingDate": "2027-01-24",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064232",
           "govVacancyId": "VAC2000064232",
-          "firstSeen": "2026-12-09",
-          "lastSeen": "2026-12-09",
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
           "customerFacing": "core",
           "nameConfidence": "official",
           "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064232"
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:14:09Z",
+        "checkedAt": "2026-12-11T01:18:06Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -745,7 +742,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-09T23:14:10Z",
+        "checkedAt": "2026-12-11T01:18:07Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
