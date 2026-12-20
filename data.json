@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-20T19:52:10Z",
+    "lastUpdated": "2026-12-20T23:12:39Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000055580",
@@ -133,7 +133,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T19:51:57Z",
+        "checkedAt": "2026-12-20T23:12:19Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -231,7 +231,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T19:52:00Z",
+        "checkedAt": "2026-12-20T23:12:24Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -293,7 +293,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T19:52:00Z",
+        "checkedAt": "2026-12-20T23:12:25Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -440,7 +440,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T19:52:01Z",
+        "checkedAt": "2026-12-20T23:12:27Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 8,
@@ -519,7 +519,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T19:52:02Z",
+        "checkedAt": "2026-12-20T23:12:29Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -598,7 +598,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T19:52:03Z",
+        "checkedAt": "2026-12-20T23:12:29Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -694,7 +694,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T19:52:04Z",
+        "checkedAt": "2026-12-20T23:12:30Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -756,7 +756,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-20T19:52:04Z",
+        "checkedAt": "2026-12-20T23:12:31Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
