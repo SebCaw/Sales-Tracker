@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T01:15:08Z",
+    "lastUpdated": "2026-12-30T15:54:20Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000055580",
@@ -26,18 +26,6 @@
     "newSinceLastScrape": []
   },
   "interestListings": [
-    {
-      "id": "VAC2000068367",
-      "company": "AMAZON UK SERVICES LTD.",
-      "title": "Sales Apprentice (42-month Fixed Term Contract)",
-      "standard": "Level 6",
-      "location": "London (EC2A 3NG)",
-      "salary": null,
-      "category": "Sales",
-      "closingDate": "2027-01-31",
-      "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068367",
-      "firstSeen": "2026-12-30"
-    },
     {
       "id": "VAC2000062758",
       "company": "Lloyds Banking Group",
@@ -159,7 +147,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-30T01:14:51Z",
+        "checkedAt": "2026-12-30T15:54:03Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -257,7 +245,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-30T01:14:54Z",
+        "checkedAt": "2026-12-30T15:54:06Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -319,7 +307,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-30T01:14:55Z",
+        "checkedAt": "2026-12-30T15:54:07Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -466,7 +454,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-30T01:14:56Z",
+        "checkedAt": "2026-12-30T15:54:08Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 8,
@@ -545,7 +533,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-30T01:14:58Z",
+        "checkedAt": "2026-12-30T15:54:10Z",
         "reachable": true,
         "httpStatus": 200,
         "mentions": 0,
@@ -624,7 +612,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-30T01:14:59Z",
+        "checkedAt": "2026-12-30T15:54:11Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -720,7 +708,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-30T01:15:00Z",
+        "checkedAt": "2026-12-30T15:54:12Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
@@ -782,7 +770,7 @@
         }
       ],
       "siteCheck": {
-        "checkedAt": "2026-12-30T01:15:01Z",
+        "checkedAt": "2026-12-30T15:54:13Z",
         "reachable": false,
         "httpStatus": 403,
         "mentions": 0,
